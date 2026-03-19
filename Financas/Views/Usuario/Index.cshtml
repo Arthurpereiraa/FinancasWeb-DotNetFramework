@@ -1,0 +1,23 @@
+﻿
+@model IList<Financas.Entidades.Usuario>
+
+@Html.ActionLink("Novo Usuário", "Form")
+
+<table class="table-hover">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Nome</th>
+            <th>Email</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var usuario in Model)
+        {
+            <tr>
+                <td>@usuario.Id</td>
+                <td>@usuario.Name</td>
+                <td>@usuario.Email</td>
+            </tr>
+        }
+    </tbody>

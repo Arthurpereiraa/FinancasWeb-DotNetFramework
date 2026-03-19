@@ -1,0 +1,119 @@
+﻿/* 
+   Variáveis de Cores (Paleta Dark Modern)
+    */
+:root {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-primary: #e0e0e0;
+    --text-secondary: #a0a0a0;
+    --accent-color: #00d2ff; /* Azul neon para botões e destaques */
+    --accent-hover: #3a7bd5;
+    /* Cores Financeiras */
+    --receita-color: #00e676; /* Verde para entradas */
+    --despesa-color: #ff5252; /* Vermelho para saídas */
+    --border-color: #333333;
+}
+
+/* 
+   Reset Básico e Tipografia
+    */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding-bottom: 20px;
+}
+
+/* 
+   Cards do Dashboard
+    */
+.finance-card {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease-in-out;
+}
+
+    .finance-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .finance-card h3 {
+        margin-top: 0;
+        color: var(--text-secondary);
+        font-size: 1.1rem;
+        font-weight: 500;
+    }
+
+    .finance-card .value {
+        font-size: 2rem;
+        font-weight: bold;
+        margin: 10px 0 0 0;
+    }
+
+/* 
+   Tabelas de Transações (Extrato)
+   */
+.table-finance {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: var(--card-bg);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+    .table-finance th, .table-finance td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .table-finance th {
+        background-color: #252525;
+        color: var(--text-secondary);
+        font-weight: 600;
+    }
+
+    .table-finance tr:hover {
+        background-color: #2a2a2a;
+    }
+
+/* 
+   Classes de Destaque Financeiro
+  */
+.valor-positivo {
+    color: var(--receita-color);
+    font-weight: bold;
+}
+
+.valor-negativo {
+    color: var(--despesa-color);
+    font-weight: bold;
+}
+
+/* 
+   Botões Customizados
+   */
+.btn-modern {
+    background: linear-gradient(45deg, var(--accent-hover), var(--accent-color));
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: opacity 0.3s;
+}
+
+    .btn-modern:hover {
+        opacity: 0.8;
+        color: #fff;
+        text-decoration: none;
+    }
